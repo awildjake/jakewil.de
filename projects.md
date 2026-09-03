@@ -5,7 +5,7 @@ title: Projects
 
 ## [SJ Build](https://sjbuild.org/)
 
-SJ Build is a tool designed to help you stay up to date with housing developments in the City of San Jose by making publicly available information easily accessible. It is an on going project I maintain in my free time.
+SJ Build is a tool designed to help you stay up to date on housing developments in the City of San Jose by making publicly available information easy to access. It is an ongoing project I maintain in my free time.
 
 ## Other Projects
 
